@@ -16,6 +16,7 @@ export const routes = {
   en: {
     home: internalUrl("en/"),
     map: internalUrl("en/map/"),
+    nowcasts: internalUrl("en/daily-estimates/"),
     when: internalUrl("en/when/"),
     activities: internalUrl("en/activities/"),
     data: internalUrl("en/data/"),
@@ -28,6 +29,7 @@ export const routes = {
   es: {
     home: internalUrl("es/"),
     map: internalUrl("es/mapa/"),
+    nowcasts: internalUrl("es/estimaciones-diarias/"),
     when: internalUrl("es/cuando/"),
     activities: internalUrl("es/actividades/"),
     data: internalUrl("es/datos/"),
@@ -40,6 +42,7 @@ export const routes = {
   ca: {
     home: internalUrl(""),
     map: internalUrl("mapa/"),
+    nowcasts: internalUrl("estimacions-diaries/"),
     when: internalUrl("quan/"),
     activities: internalUrl("activitats/"),
     data: internalUrl("dades/"),

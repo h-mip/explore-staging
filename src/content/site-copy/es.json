@@ -73,6 +73,12 @@
         }
       ]
     },
+    "nowcasts": {
+      "eyebrow": "H-MIP y E4Warning",
+      "title": "Estimaciones diarias de mosquitos",
+      "text": "La investigación de H-MIP, junto con el proyecto E4Warning, ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana.",
+      "link": "Ver las estimaciones diarias"
+    },
     "action": {
       "scienceEyebrow": "Ayuda a la ciencia",
       "scienceTitle": "Comparte observaciones con Mosquito Alert",
@@ -103,6 +109,8 @@
         "El proyecto Human–Mosquito Interaction investiga las circunstancias en que las personas se encuentran con los mosquitos. Relaciona la actividad y los desplazamientos humanos con la ecología de los mosquitos, con especial atención al mosquito tigre en Cataluña.",
         "H-MIP Explora es el espacio público que acompaña a esa investigación. Su mapa presenta estimaciones mensuales del modelo para Cataluña. Se añadirán resultados de encuestas cuando haya datos verificados."
       ],
+      "nowcasts": "Con el proyecto E4Warning, la investigación de H-MIP también ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana en portales propios.",
+      "nowcastsLink": "Estimaciones diarias",
       "link": "Visitar el sitio web de H-MIP"
     },
     "methods": {
@@ -265,7 +273,68 @@
       "Oct",
       "Nov",
       "Dic"
-    ]
+    ],
+    "nowcastsText": "Estimaciones para cada día, con previsiones para los días siguientes:",
+    "nowcastsLink": "Estimaciones diarias"
+  },
+  "nowcasts": {
+    "metaTitle": "Estimaciones diarias de mosquitos — H-MIP Explora",
+    "metaDescription": "Estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, fruto de la investigación de H-MIP con el proyecto E4Warning.",
+    "eyebrow": "H-MIP y E4Warning",
+    "title": "Estimaciones diarias de mosquitos",
+    "lead": "H-MIP ha estudiado dónde y cuándo las personas se encuentran con el mosquito tigre en Cataluña. Junto con el proyecto E4Warning, esta investigación ha dado lugar a estimaciones diarias de la actividad de los mosquitos, que se elaboran cada mañana a partir de trampas inteligentes, notificaciones de Mosquito Alert y datos meteorológicos. Las estimaciones se publican en portales propios, dirigidos a las agencias de salud pública y a cualquier persona interesada.",
+    "portalsTitle": "Los portales",
+    "portals": {
+      "barcelona": {
+        "name": "Barcelona",
+        "text": "La ciudad y cada uno de sus 73 barrios, día a día, con una previsión hora a hora para la semana siguiente, mapas a 20 m y una previsión estacional.",
+        "alt": "Mapa a nivel de calle del portal de Barcelona para 2026: la ciudad en tonos de azul, más oscuros donde se espera que una trampa capture más mosquitos tigre."
+      },
+      "catalonia": {
+        "name": "Cataluña",
+        "text": "Cataluña y cada uno de sus municipios, día a día, con una previsión hora a hora para la semana siguiente y un mapa a 200 m de la probabilidad de presencia del mosquito tigre.",
+        "alt": "Mapa a 200 m del portal de Cataluña para 2026: los municipios de Cataluña en tonos de naranja, más oscuros en las zonas urbanizadas y en la costa, y en gris donde aún no se ha registrado el mosquito tigre, sobre todo en el Pirineo."
+      },
+      "girona": {
+        "name": "Girona",
+        "text": "La provincia de Girona y cada uno de sus municipios, día a día, con una previsión hora a hora para la semana siguiente y un mapa a 100 m de la probabilidad de presencia del mosquito tigre.",
+        "alt": "Mapa a 100 m del portal de Girona para 2026: los municipios de la provincia en tonos de naranja, más oscuros en los núcleos urbanos y en la Costa Brava, y en gris en algunos municipios del Pirineo donde aún no se ha registrado el mosquito tigre."
+      }
+    },
+    "open": "Abrir el portal",
+    "openData": "Datos abiertos",
+    "elsewhereTitle": "También en otros lugares",
+    "elsewhereText": "Con el proyecto E4Warning, el mismo sistema funciona también en el Ática (Grecia) y recoge datos en Jamaica y en Brasilia, Río de Janeiro y São Paulo (Brasil). Estos portales están en inglés.",
+    "elsewhereLink": "Resumen de E4Warning (en inglés)",
+    "researchTitle": "De la investigación de H-MIP",
+    "points": [
+      {
+        "id": "hours",
+        "title": "Hora a hora",
+        "text": "Los portales prevén la actividad de los mosquitos para cada hora de la semana siguiente. Cuándo se producen las picaduras fue una de las preguntas centrales de H-MIP."
+      },
+      {
+        "id": "bias",
+        "title": "Dónde están los participantes",
+        "text": "La probabilidad de presencia se calcula a partir de las notificaciones de Mosquito Alert teniendo en cuenta dónde es probable que haya participantes, para que los mapas muestren mosquitos y no participantes. Se basa en la investigación de H-MIP sobre los sesgos de muestreo en la ciencia ciudadana."
+      },
+      {
+        "id": "article",
+        "title": "El artículo",
+        "text": "Los modelos de las estimaciones se describen en un artículo enviado para publicación. Su código es abierto."
+      }
+    ],
+    "biasSource": "Padilla-Pozo et al. 2024, Scientific Reports",
+    "articleStatus": "Enviado para publicación",
+    "codeLabel": "Código",
+    "mapNoteTitle": "El mapa de Explora y los portales",
+    "mapNote": "El mapa de Explora muestra estimaciones para cada mes. Los portales muestran cada día y hacen previsiones para los días siguientes.",
+    "mapLink": "Mapa de Explora",
+    "creditsTitle": "Datos y financiación",
+    "dataText": "Las estimaciones de los portales son datos abiertos, con licencia CC BY 4.0.",
+    "dataLink": "Datos y código en los que se basan",
+    "fundingText": "La investigación en la que se basan estas estimaciones ha recibido financiación del Consejo Europeo de Investigación a través del programa Horizonte 2020 de la Unión Europea (H-MIP, 853271), del programa Horizonte Europa de la Unión Europea (E4Warning, 101086640) y de la Fundación “la Caixa” (HR19-00336).",
+    "picturesText": "Imágenes: mapas de 2026 de los portales, capturados en diciembre de 2026. Mapas de fondo © Institut Cartogràfic i Geològic de Catalunya."
   },
   "when": {
     "metaTitle": "Cuándo se registran picaduras — H-MIP Explora",

@@ -20,6 +20,7 @@ npm run build
 - Approved map explanations are in `src/content/map-method/{ca,es,en}.md`.
 - Legal, privacy and accessibility notices are in `src/content/policies/{ca,es,en}/`.
 - Page wording is in `src/content/site-copy/{ca,es,en}.json`. Follow [the short copy guide](src/content/site-copy/README.md).
+- The Daily estimates page lists the nowcast portals in `src/data/nowcasts.ts`. Its pictures are screenshots of the portals' maps in `public/nowcasts/`, 600 and 1200 px wide, saved as WebP without metadata.
 - Stories are Markdown files in `src/content/stories/`. Draft stories do not appear on the site. `stagingOnly: true` keeps an example story off production.
 - Short interface labels in components remain developer-maintained.
 

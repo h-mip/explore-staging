@@ -73,6 +73,12 @@
         }
       ]
     },
+    "nowcasts": {
+      "eyebrow": "H-MIP and E4Warning",
+      "title": "Daily mosquito estimates",
+      "text": "H-MIP's research, together with the E4Warning project, led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning.",
+      "link": "See the daily estimates"
+    },
     "action": {
       "scienceEyebrow": "Help science",
       "scienceTitle": "Contribute observations through Mosquito Alert",
@@ -103,6 +109,8 @@
         "The Human–Mosquito Interaction Project investigates the circumstances in which people encounter mosquitoes. Its research connects human activity and movement with mosquito ecology, with a focus on the tiger mosquito in Catalonia.",
         "H-MIP Explore is the public-facing companion to that research. Its map presents monthly model estimates for Catalonia. Further survey findings will appear when verified data is available."
       ],
+      "nowcasts": "With the E4Warning project, H-MIP's research also led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning on their own portals.",
+      "nowcastsLink": "Daily estimates",
       "link": "Visit the H-MIP project website"
     },
     "methods": {
@@ -265,7 +273,68 @@
       "Oct",
       "Nov",
       "Dec"
-    ]
+    ],
+    "nowcastsText": "Estimates for each day, with forecasts for the days ahead:",
+    "nowcastsLink": "Daily estimates"
+  },
+  "nowcasts": {
+    "metaTitle": "Daily mosquito estimates — H-MIP Explore",
+    "metaDescription": "Daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, from H-MIP's research with the E4Warning project.",
+    "eyebrow": "H-MIP and E4Warning",
+    "title": "Daily mosquito estimates",
+    "lead": "H-MIP studied where and when people in Catalonia meet tiger mosquitoes. Together with the E4Warning project, this work led to daily estimates of mosquito activity, made every morning from smart traps, Mosquito Alert reports and the weather. The estimates are published on their own portals, for public health agencies and anyone interested.",
+    "portalsTitle": "The portals",
+    "portals": {
+      "barcelona": {
+        "name": "Barcelona",
+        "text": "The city and each of its 73 neighbourhoods, day by day, with an hour-by-hour forecast for the week ahead, maps at 20 m and a seasonal outlook.",
+        "alt": "The Barcelona portal's street-level map for 2026: the city in shades of blue, darker where a trap would be expected to catch more tiger mosquitoes."
+      },
+      "catalonia": {
+        "name": "Catalonia",
+        "text": "Catalonia and each of its municipalities, day by day, with an hour-by-hour forecast for the week ahead and a 200 m map of the probability that the tiger mosquito is present.",
+        "alt": "The Catalonia portal's 200 m map for 2026: Catalonia's municipalities in shades of orange, darker in built-up areas and along the coast, and grey where the tiger mosquito has not been recorded yet, mostly in the Pyrenees."
+      },
+      "girona": {
+        "name": "Girona",
+        "text": "The province of Girona and each of its municipalities, day by day, with an hour-by-hour forecast for the week ahead and a 100 m map of the probability that the tiger mosquito is present.",
+        "alt": "The Girona portal's 100 m map for 2026: the province's municipalities in shades of orange, darker in towns and along the Costa Brava, and grey in a few municipalities of the Pyrenees where the tiger mosquito has not been recorded yet."
+      }
+    },
+    "open": "Open the portal",
+    "openData": "Open data",
+    "elsewhereTitle": "Also running elsewhere",
+    "elsewhereText": "With the E4Warning project, the same system also runs for Attica in Greece, and is gathering data in Jamaica and in Brasília, Rio de Janeiro and São Paulo in Brazil. Those portals are in English.",
+    "elsewhereLink": "E4Warning overview",
+    "researchTitle": "From H-MIP's research",
+    "points": [
+      {
+        "id": "hours",
+        "title": "Hour by hour",
+        "text": "The portals forecast mosquito activity for each hour of the week ahead. When people are bitten was one of H-MIP's central questions."
+      },
+      {
+        "id": "bias",
+        "title": "Where participants are",
+        "text": "The probability of presence comes from Mosquito Alert reports and allows for where participants are likely to be, so that the maps show mosquitoes rather than participants. It builds on H-MIP's work on sampling bias in citizen science."
+      },
+      {
+        "id": "article",
+        "title": "The article",
+        "text": "The models behind the estimates are described in an article submitted for publication. Their code is open."
+      }
+    ],
+    "biasSource": "Padilla-Pozo et al. 2024, Scientific Reports",
+    "articleStatus": "Submitted for publication",
+    "codeLabel": "Code",
+    "mapNoteTitle": "Explore's map and the portals",
+    "mapNote": "Explore's own map shows estimates for each month. The portals show each day, and forecast the days ahead.",
+    "mapLink": "Explore's map",
+    "creditsTitle": "Data and funding",
+    "dataText": "The portals' estimates are open data under CC BY 4.0.",
+    "dataLink": "The data and code behind them",
+    "fundingText": "The research behind these estimates received funding from the European Research Council through the European Union's Horizon 2020 programme (H-MIP, 853271), from the European Union's Horizon Europe programme (E4Warning, 101086640) and from the “la Caixa” Foundation (HR19-00336).",
+    "picturesText": "Pictures: the portals' maps of 2026, captured in December 2026. Background maps © Institut Cartogràfic i Geològic de Catalunya."
   },
   "when": {
     "metaTitle": "When bites happen — H-MIP Explore",

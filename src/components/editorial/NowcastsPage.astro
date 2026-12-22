@@ -1,0 +1,117 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import type { HomeLocale } from "../../data/home";
+import { e4warningOverviewUrl, nowcastArticle, nowcastPortals, nowcastsContent, samplingBiasDoi } from "../../data/nowcasts";
+import { internalUrl, routes } from "../../utils/urls";
+
+interface Props { locale: HomeLocale }
+const { locale } = Astro.props;
+const copy = nowcastsContent[locale];
+const picture = (id: string, width: 600 | 1200) => internalUrl(`nowcasts/${id}-${width}.webp`);
+// Headings may wrap at the hyphen in "H-MIP"; split it out so it can be kept on one line.
+const projectParts = (text: string) => text.split("H-MIP");
+---
+
+<BaseLayout locale={locale} title={copy.metaTitle} description={copy.metaDescription}>
+  <div class="wrap page nowcasts-page">
+    <header class="page-head">
+      <p class="eyebrow">{copy.eyebrow}</p>
+      <h1>{copy.title}</h1>
+      <p class="lead">{copy.lead}</p>
+    </header>
+
+    <section class="portals" aria-labelledby="portals-title">
+      <h2 id="portals-title" class="section-title">{copy.portalsTitle}</h2>
+      <div class="portal-grid">
+        {nowcastPortals.map((portal) => {
+          const text = copy.portals[portal.id];
+          return <article class="portal">
+            <img class="portal-picture" src={picture(portal.id, 1200)} srcset={`${picture(portal.id, 600)} 600w, ${picture(portal.id, 1200)} 1200w`} sizes="(max-width: 900px) 640px, 380px" width="1200" height="788" alt={text.alt} loading="lazy" decoding="async" />
+            <div class="portal-body">
+              <h3>{text.name}</h3>
+              <p>{text.text}</p>
+              <div class="portal-links">
+                <a class="btn btn-primary" href={`${portal.url}?lang=${locale}`} target="_blank" rel="noopener noreferrer">{copy.open}<span class="visually-hidden">: {text.name}</span> <span aria-hidden="true">↗</span></a>
+                <a class="data-link" href={portal.data} target="_blank" rel="noopener noreferrer">{copy.openData}<span class="visually-hidden">: {text.name}</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>;
+        })}
+      </div>
+      <div class="elsewhere">
+        <h3>{copy.elsewhereTitle}</h3>
+        <p>{copy.elsewhereText}</p>
+        <a href={e4warningOverviewUrl} hreflang="en" target="_blank" rel="noopener noreferrer">{copy.elsewhereLink} <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="nowcast-group" aria-labelledby="research-title">
+      <div class="group-heading"><h2 id="research-title">{projectParts(copy.researchTitle).map((part, index) => index === 0 ? part : <Fragment><span class="nowrap">H-MIP</span>{part}</Fragment>)}</h2></div>
+      <div class="points">
+        {copy.points.map((point) => <article class="point">
+          <h3>{point.title}</h3>
+          <p>{point.text}</p>
+          {point.id === "bias" && <a href={`https://doi.org/${samplingBiasDoi}`} target="_blank" rel="noopener noreferrer">{copy.biasSource} <span aria-hidden="true">↗</span></a>}
+          {point.id === "article" && <div class="reference">
+            <p class="reference-authors">{nowcastArticle.authors}</p>
+            <p class="reference-title"><cite lang="en">{nowcastArticle.title}</cite></p>
+            <p class="reference-meta">{copy.articleStatus}</p>
+            <a href={`https://doi.org/${nowcastArticle.codeDoi}`} target="_blank" rel="noopener noreferrer">{copy.codeLabel} · DOI: {nowcastArticle.codeDoi} <span aria-hidden="true">↗</span></a>
+          </div>}
+        </article>)}
+        <article class="point">
+          <h3>{copy.mapNoteTitle}</h3>
+          <p>{copy.mapNote}</p>
+          <a href={routes[locale].map}>{copy.mapLink} <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="nowcast-group" aria-labelledby="credits-title">
+      <div class="group-heading"><h2 id="credits-title">{copy.creditsTitle}</h2></div>
+      <div class="credits">
+        <p>{copy.dataText}</p>
+        <a href={routes[locale].data}>{copy.dataLink} <span aria-hidden="true">→</span></a>
+        <p>{copy.fundingText}</p>
+        <p class="fine">{copy.picturesText}</p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-head{display:grid;gap:14px;max-width:860px;margin-bottom:46px}
+  .page-head h1{font-size:clamp(2.55rem,4.8vw,4.6rem)}
+  .section-title{margin-bottom:18px;font-size:clamp(1.5rem,2.4vw,2rem)}
+  .portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .portal{display:grid;grid-template-rows:auto 1fr;min-width:0;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:9px}
+  .portal-picture{display:block;width:100%;height:auto;aspect-ratio:1200/788;border-bottom:1px solid var(--line);background:#e9ecea}
+  .portal-body{display:grid;grid-template-rows:auto auto 1fr;gap:10px;padding:20px 22px 22px}
+  .portal h3{font:650 1.45rem/1.2 var(--serif)}
+  .portal p{color:var(--ink-2);font-size:.91rem}
+  .portal-links{display:flex;flex-wrap:wrap;align-items:center;align-self:end;gap:10px 18px;margin-top:6px}
+  .data-link{font-size:.84rem;font-weight:700}
+  .elsewhere{display:grid;gap:8px;max-width:760px;margin-top:22px;padding:20px 22px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px}
+  .elsewhere h3{font:650 1.15rem/1.3 var(--serif)}
+  .elsewhere p{color:var(--ink-2);font-size:.91rem}
+  .elsewhere a,.point a,.credits a{width:max-content;max-width:100%;font-size:.84rem;font-weight:700}
+  .nowcast-group{display:grid;grid-template-columns:220px minmax(0,1fr);gap:34px;margin-top:64px;padding-top:14px;border-top:2px solid var(--ink)}
+  .group-heading h2{margin-top:5px;font-size:1.65rem}
+  .points{display:grid;min-width:0;max-width:760px}
+  .point{display:grid;gap:8px;padding:4px 0 22px}
+  .point+.point{padding-top:20px;border-top:1px solid var(--line)}
+  .point h3{font:650 1.22rem/1.3 var(--serif)}
+  .point p{max-width:68ch;color:var(--ink-2);font-size:.93rem}
+  .reference{display:grid;gap:6px;margin-top:4px;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+  .reference .reference-authors{color:var(--ink-2);font-size:.85rem}
+  .reference-title cite{color:var(--ink);font:italic 650 1.05rem/1.35 var(--serif)}
+  .reference .reference-meta{color:var(--ink-3);font:650 .7rem var(--mono);letter-spacing:.05em;text-transform:uppercase}
+  .credits{display:grid;gap:12px;max-width:760px}
+  .credits p{max-width:70ch;color:var(--ink-2);font-size:.91rem}
+  .credits .fine{color:var(--ink-3);font-size:.8rem}
+  .nowrap{white-space:nowrap}
+  .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  @media(max-width:900px){.portal-grid{grid-template-columns:1fr;max-width:640px}}
+  @media(max-width:820px){.nowcast-group{grid-template-columns:1fr;gap:14px}}
+  @media(max-width:600px){.page-head{margin-bottom:34px}.page-head h1{font-size:clamp(2.4rem,12vw,3.5rem)}}
+</style>

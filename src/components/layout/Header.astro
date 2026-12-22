@@ -8,9 +8,9 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 
 const labels = {
-  en: { home: "Home", map: "Map", when: "When bites happen", activities: "Activities & places", data: "Data & code", about: "About", stories: "Stories" },
-  es: { home: "Inicio", map: "Mapa", when: "Cuándo ocurren las picaduras", activities: "Actividades y lugares", data: "Datos y código", about: "Sobre el proyecto", stories: "Historias" },
-  ca: { home: "Inici", map: "Mapa", when: "Quan es produeixen les picades", activities: "Activitats i llocs", data: "Dades i codi", about: "Sobre el projecte", stories: "Històries" },
+  en: { home: "Home", map: "Map", nowcasts: "Daily estimates", when: "When bites happen", activities: "Activities & places", data: "Data & code", about: "About", stories: "Stories" },
+  es: { home: "Inicio", map: "Mapa", nowcasts: "Estimaciones diarias", when: "Cuándo ocurren las picaduras", activities: "Actividades y lugares", data: "Datos y código", about: "Sobre el proyecto", stories: "Historias" },
+  ca: { home: "Inici", map: "Mapa", nowcasts: "Estimacions diàries", when: "Quan es produeixen les picades", activities: "Activitats i llocs", data: "Dades i codi", about: "Sobre el projecte", stories: "Històries" },
 } satisfies Record<Locale, Record<string, string>>;
 
 const currentRoutes = routes[locale];
@@ -21,6 +21,7 @@ const storyLocales = new Set((await getCollection("stories", isPublishedStory)).
 const navItems: [keyof typeof currentRoutes, string][] = [
   ["map", currentLabels.map],
   ...(siteSettings.showSurveyResults ? [["when", currentLabels.when], ["activities", currentLabels.activities]] as [keyof typeof currentRoutes, string][] : []),
+  ["nowcasts", currentLabels.nowcasts],
   ["data", currentLabels.data],
   ["about", currentLabels.about],
   ...(storyLocales.has(locale) ? [["stories", currentLabels.stories] as [keyof typeof currentRoutes, string]] : []),

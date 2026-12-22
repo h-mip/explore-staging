@@ -4,6 +4,7 @@ import HomeHero from "../components/home/HomeHero.astro";
 import HeadlineFindings from "../components/home/HeadlineFindings.astro";
 import ExploreTeasers from "../components/home/ExploreTeasers.astro";
 import PublicAction from "../components/home/PublicAction.astro";
+import NowcastTeaser from "../components/home/NowcastTeaser.astro";
 import { siteSettings } from "../data/siteSettings";
 import { homeContent } from "../data/home";
 import StagingSectionToggle from "../components/editorial/StagingSectionToggle.astro";
@@ -14,6 +15,7 @@ import StagingSectionToggle from "../components/editorial/StagingSectionToggle.a
     <HomeHero locale="ca" />
     {siteSettings.showSurveyResults && <StagingSectionToggle locale="ca" label={homeContent.ca.findings.title}><HeadlineFindings locale="ca" /></StagingSectionToggle>}
     {siteSettings.showSurveyResults && <StagingSectionToggle locale="ca" label={homeContent.ca.explore.title}><ExploreTeasers locale="ca" /></StagingSectionToggle>}
+    <NowcastTeaser locale="ca" />
     <PublicAction locale="ca" />
   </div>
 </BaseLayout>

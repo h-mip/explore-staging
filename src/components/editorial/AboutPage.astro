@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import type { HomeLocale } from "../../data/home";
 import { aboutContent } from "../../data/about";
 import { publications } from "../../data/publications";
-import { mainSiteUrls } from "../../utils/urls";
+import { mainSiteUrls, routes } from "../../utils/urls";
 
 interface Props { locale: HomeLocale }
 const { locale } = Astro.props;
@@ -32,6 +32,8 @@ const resultsUrl = locale === "es" ? "https://cordis.europa.eu/project/id/853271
           <p class="eyebrow">{copy.nav.project}</p>
           <h2 id="project-title">{copy.project.title}</h2>
           {copy.project.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+          <p>{copy.project.nowcasts}</p>
+          <a class="text-link" href={routes[locale].nowcasts}>{copy.project.nowcastsLink} <span aria-hidden="true">→</span></a>
           <a class="text-link" href={projectUrl} target="_blank" rel="noopener noreferrer">{copy.project.link} <span aria-hidden="true">↗</span></a>
         </section>
 
