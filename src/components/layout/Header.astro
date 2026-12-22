@@ -32,6 +32,8 @@ function isCurrent(path: string) {
   return pathname.startsWith(path);
 }
 
+// With six or more items (survey sections and stories published), the Catalan and Spanish menus need up
+// to about 1,250 px, so the header switches to the Menu button below 1,260 px instead of 1,050 px.
 const sections = [["home", currentLabels.home], ...navItems] as const;
 const currentSection = (Object.entries(currentRoutes).find(([, href]) => isCurrent(href))?.[0] ?? "home") as keyof typeof currentRoutes;
 const alternateRoutes = {
@@ -48,7 +50,7 @@ const productName = locale === "en" ? "Explore" : "Explora";
 const projectSiteLabel = { en: "H-MIP project website", es: "Sitio web del proyecto H-MIP", ca: "Lloc web del projecte H-MIP" }[locale];
 ---
 
-<header class="site-header">
+<header class:list={["site-header", { "nav-long": navItems.length >= 6 }]}>
   <div class="header-inner wrap">
     <div class="brand">
       <a class="brand-logo" href={mainSiteUrls[locale]}>
@@ -104,17 +106,23 @@ const projectSiteLabel = { en: "H-MIP project website", es: "Sitio web del proye
   .language-switcher a[aria-current="true"]{background:#dfe8e4;color:#071512}
 
   .mobile-nav{display:none}
+  .mobile-nav summary{display:block;padding:6px 9px;border:1px solid var(--line-strong);border-radius:6px;color:var(--ink);font-size:.8rem;font-weight:700;cursor:pointer;list-style:none}
+  .mobile-nav summary::-webkit-details-marker{display:none}
+  .mobile-nav summary:hover,.mobile-nav[open] summary{background:var(--surface-soft)}
+  .mobile-nav nav{position:absolute;top:100%;right:var(--page-padding);display:grid;width:min(300px,calc(100vw - 36px));padding:8px;border:1px solid var(--line-strong);border-radius:0 0 7px 7px;background:#0a1c18;box-shadow:0 16px 30px rgba(0,0,0,.28)}
+  .mobile-nav nav a{padding:10px 12px;border-radius:4px;color:var(--ink-2);font-size:.88rem;font-weight:650;text-decoration:none}
+  .mobile-nav nav a:hover,.mobile-nav nav a[aria-current="page"]{background:var(--surface-soft);color:var(--ink)}
 
   @media(max-width:1050px){
     .main-nav{display:none}
     .mobile-nav{display:block;margin-left:auto}
-    .mobile-nav summary{display:block;padding:6px 9px;border:1px solid var(--line-strong);border-radius:6px;color:var(--ink);font-size:.8rem;font-weight:700;cursor:pointer;list-style:none}
-    .mobile-nav summary::-webkit-details-marker{display:none}
-    .mobile-nav summary:hover,.mobile-nav[open] summary{background:var(--surface-soft)}
-    .mobile-nav nav{position:absolute;top:100%;right:var(--page-padding);display:grid;width:min(300px,calc(100vw - 36px));padding:8px;border:1px solid var(--line-strong);border-radius:0 0 7px 7px;background:#0a1c18;box-shadow:0 16px 30px rgba(0,0,0,.28)}
-    .mobile-nav nav a{padding:10px 12px;border-radius:4px;color:var(--ink-2);font-size:.88rem;font-weight:650;text-decoration:none}
-    .mobile-nav nav a:hover,.mobile-nav nav a[aria-current="page"]{background:var(--surface-soft);color:var(--ink)}
     .language-switcher{margin-left:0}
+  }
+
+  @media(max-width:1260px){
+    .nav-long .main-nav{display:none}
+    .nav-long .mobile-nav{display:block;margin-left:auto}
+    .nav-long .language-switcher{margin-left:0}
   }
 
   @media(max-width:600px){
