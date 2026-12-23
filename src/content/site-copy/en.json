@@ -76,7 +76,7 @@
     "nowcasts": {
       "eyebrow": "H-MIP and E4Warning",
       "title": "Daily mosquito estimates",
-      "text": "H-MIP's research, together with the E4Warning project, led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning.",
+      "text": "H-MIP's research, in collaboration with the E4Warning project, led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning.",
       "link": "See the daily estimates"
     },
     "action": {
@@ -109,7 +109,7 @@
         "The Human–Mosquito Interaction Project investigates the circumstances in which people encounter mosquitoes. Its research connects human activity and movement with mosquito ecology, with a focus on the tiger mosquito in Catalonia.",
         "H-MIP Explore is the public-facing companion to that research. Its map presents monthly model estimates for Catalonia. Further survey findings will appear when verified data is available."
       ],
-      "nowcasts": "With the E4Warning project, H-MIP's research also led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning on their own portals.",
+      "nowcasts": "In collaboration with the E4Warning project, H-MIP's research also led to daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, published every morning on their own portals.",
       "nowcastsLink": "Daily estimates",
       "link": "Visit the H-MIP project website"
     },
@@ -279,10 +279,10 @@
   },
   "nowcasts": {
     "metaTitle": "Daily mosquito estimates — H-MIP Explore",
-    "metaDescription": "Daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, from H-MIP's research with the E4Warning project.",
+    "metaDescription": "Daily estimates of tiger mosquito activity for Barcelona, Catalonia and Girona, from H-MIP's research in collaboration with the E4Warning project.",
     "eyebrow": "H-MIP and E4Warning",
     "title": "Daily mosquito estimates",
-    "lead": "H-MIP studied where and when people in Catalonia meet tiger mosquitoes. Together with the E4Warning project, this work led to daily estimates of mosquito activity, made every morning from smart traps, Mosquito Alert reports and the weather. The estimates are published on their own portals, for public health agencies and anyone interested.",
+    "lead": "H-MIP studied where and when people in Catalonia meet tiger mosquitoes. In collaboration with the E4Warning project, this work led to daily estimates of mosquito activity, made every morning from smart traps, Mosquito Alert reports and the weather. The estimates are published on their own portals, for public health agencies and anyone interested.",
     "portalsTitle": "The portals",
     "portals": {
       "barcelona": {

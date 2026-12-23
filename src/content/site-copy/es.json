@@ -76,7 +76,7 @@
     "nowcasts": {
       "eyebrow": "H-MIP y E4Warning",
       "title": "Estimaciones diarias de mosquitos",
-      "text": "La investigación de H-MIP, junto con el proyecto E4Warning, ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana.",
+      "text": "La investigación de H-MIP, en colaboración con el proyecto E4Warning, ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana.",
       "link": "Ver las estimaciones diarias"
     },
     "action": {
@@ -109,7 +109,7 @@
         "El proyecto Human–Mosquito Interaction investiga las circunstancias en que las personas se encuentran con los mosquitos. Relaciona la actividad y los desplazamientos humanos con la ecología de los mosquitos, con especial atención al mosquito tigre en Cataluña.",
         "H-MIP Explora es el espacio público que acompaña a esa investigación. Su mapa presenta estimaciones mensuales del modelo para Cataluña. Se añadirán resultados de encuestas cuando haya datos verificados."
       ],
-      "nowcasts": "Con el proyecto E4Warning, la investigación de H-MIP también ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana en portales propios.",
+      "nowcasts": "En colaboración con el proyecto E4Warning, la investigación de H-MIP también ha dado lugar a estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, publicadas cada mañana en portales propios.",
       "nowcastsLink": "Estimaciones diarias",
       "link": "Visitar el sitio web de H-MIP"
     },
@@ -279,10 +279,10 @@
   },
   "nowcasts": {
     "metaTitle": "Estimaciones diarias de mosquitos — H-MIP Explora",
-    "metaDescription": "Estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, fruto de la investigación de H-MIP con el proyecto E4Warning.",
+    "metaDescription": "Estimaciones diarias de la actividad del mosquito tigre en Barcelona, Cataluña y Girona, fruto de la investigación de H-MIP en colaboración con el proyecto E4Warning.",
     "eyebrow": "H-MIP y E4Warning",
     "title": "Estimaciones diarias de mosquitos",
-    "lead": "H-MIP ha estudiado dónde y cuándo las personas se encuentran con el mosquito tigre en Cataluña. Junto con el proyecto E4Warning, esta investigación ha dado lugar a estimaciones diarias de la actividad de los mosquitos, que se elaboran cada mañana a partir de trampas inteligentes, notificaciones de Mosquito Alert y datos meteorológicos. Las estimaciones se publican en portales propios, dirigidos a las agencias de salud pública y a cualquier persona interesada.",
+    "lead": "H-MIP ha estudiado dónde y cuándo las personas se encuentran con el mosquito tigre en Cataluña. En colaboración con el proyecto E4Warning, esta investigación ha dado lugar a estimaciones diarias de la actividad de los mosquitos, que se elaboran cada mañana a partir de trampas inteligentes, notificaciones de Mosquito Alert y datos meteorológicos. Las estimaciones se publican en portales propios, dirigidos a las agencias de salud pública y a cualquier persona interesada.",
     "portalsTitle": "Los portales",
     "portals": {
       "barcelona": {
